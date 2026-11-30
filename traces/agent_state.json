@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "step": 0,
+  "stop_reason": "queue_completed",
+  "items_processed": 0,
+  "items_quarantined": 0,
+  "drafts_created": 0,
+  "approvals_queued": 0,
+  "started_at": "2026-11-30T08:14:00.015326+00:00",
+  "finished_at": "2026-11-30T08:14:00.018788+00:00",
+  "updated_at": "2026-11-30T08:14:00.019758+00:00"
+}

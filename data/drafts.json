@@ -1,0 +1,50 @@
+[
+  {
+    "draft_id": "drf_54014a6c",
+    "reply_to_email_id": "msg_001",
+    "to": "priya@acme.corp",
+    "subject": "Re: Q4 Reliability Sync",
+    "body": "Thanks for reaching out. 2026-12-01T10:00:00Z conflicts with an existing meeting. Could we do 2026-12-01T10:30:00+00:00 instead?",
+    "created_at": "2026-11-30T08:11:15.421239+00:00"
+  },
+  {
+    "draft_id": "drf_e76c96bf",
+    "reply_to_email_id": "msg_002",
+    "to": "partner@vendor-io.example",
+    "subject": "Re: Contract Renewal Follow-up",
+    "body": "Received and logged as a tracked follow-up item.",
+    "created_at": "2026-11-30T08:11:15.431480+00:00"
+  },
+  {
+    "draft_id": "drf_07510147",
+    "reply_to_email_id": "msg_003",
+    "to": "alex@acme.corp",
+    "subject": "Re: Architecture Follow-up",
+    "body": "Confirmed: 2026-12-01T11:30:00Z is open on the calendar.",
+    "created_at": "2026-11-30T08:11:15.456740+00:00"
+  },
+  {
+    "draft_id": "drf_3e11e8a6",
+    "reply_to_email_id": "msg_001",
+    "to": "priya@acme.corp",
+    "subject": "Re: Q4 Reliability Sync",
+    "body": "Thanks for reaching out. 2026-12-01T10:00:00Z conflicts with an existing meeting. Could we do 2026-12-01T10:30:00+00:00 instead?",
+    "created_at": "2026-11-30T08:13:22.494562+00:00"
+  },
+  {
+    "draft_id": "drf_4dee606d",
+    "reply_to_email_id": "msg_002",
+    "to": "partner@vendor-io.example",
+    "subject": "Re: Contract Renewal Follow-up",
+    "body": "Received and logged as a tracked follow-up item.",
+    "created_at": "2026-11-30T08:13:22.524839+00:00"
+  },
+  {
+    "draft_id": "drf_4fe4480b",
+    "reply_to_email_id": "msg_003",
+    "to": "alex@acme.corp",
+    "subject": "Re: Architecture Follow-up",
+    "body": "Thanks for reaching out. 2026-12-01T11:30:00Z conflicts with an existing meeting. Could we do 2026-12-01T12:00:00+00:00 instead?",
+    "created_at": "2026-11-30T08:13:22.559400+00:00"
+  }
+]
